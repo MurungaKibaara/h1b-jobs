@@ -1,0 +1,29 @@
+name: Update the list
+
+on:
+  schedule:
+    - cron: "23 6 * * *" # every day at 06:23 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v6
+      - name: Get today's list
+        run: |
+          curl -fsS --retry 5 --retry-delay 30 --retry-all-errors -A "h1b-jobs list" https://api.quessa.io/v1/lists/h1b.md -o /tmp/list.md
+          head -1 /tmp/list.md | grep -q '^# H1B jobs'
+          test "$(grep -c '^| \[' /tmp/list.md)" -ge 50
+          cp /tmp/list.md README.md
+      - name: Save it
+        run: |
+          if git diff --quiet; then echo "No changes today."; exit 0; fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Jobs for $(date -u +'%B %-d, %Y')"
+          git push
