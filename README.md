@@ -257,4 +257,3 @@ _Updated December 29, 2026._
 - See a job that has closed, or a sentence we read wrong? Open an issue and we'll fix it.
 
 Made by [Quessa](https://quessa.io/?utm_source=github), job search for people on visas in the US, Canada and the UK.
-
