@@ -1,33 +1,34 @@
 # H1B jobs: US employers that sponsor visas, updated daily
 
-**276 open jobs at 53 employers. Each one says it sponsors, and you can read the sentence before you apply.**
+**266 open jobs at 56 employers. Each one says it sponsors, and you can read the sentence before you apply.**
 
 Every job comes from the employer's own careers site. Closed jobs come off. Employers that say nothing about visas aren't here, and neither
 are recruiters or employers that sponsor "but not for every role".
 
-_Updated December 30, 2026._
+_Updated December 31, 2026._
 
 [See all H1B jobs on Quessa](https://quessa.io/h1b-jobs?utm_source=github) · [OPT jobs](https://quessa.io/opt-jobs?utm_source=github) · [Cap-exempt jobs](https://quessa.io/cap-exempt-jobs?utm_source=github) · [Match your CV to them, free](https://quessa.io/me?utm_source=github)
 
 ## Fields
 
-- [Software and engineering](#software-and-engineering): 87
+- [Software and engineering](#software-and-engineering): 79
 - [Data and AI](#data-and-ai): 23
-- [Product](#product): 15
-- [Healthcare](#healthcare): 26
-- [Finance](#finance): 7
+- [Product](#product): 13
+- [Healthcare](#healthcare): 27
+- [Finance](#finance): 8
 - [Marketing](#marketing): 18
-- [Sales](#sales): 13
-- [Operations](#operations): 15
+- [Sales](#sales): 14
+- [Operations](#operations): 17
 - [People and recruiting](#people-and-recruiting): 2
-- [Customer support](#customer-support): 3
+- [Customer support](#customer-support): 2
 - [Legal](#legal): 3
-- [Hardware, science and everything else](#hardware-science-and-everything-else): 64
+- [Hardware, science and everything else](#hardware-science-and-everything-else): 60
 
 ## Software and engineering
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Help Desk Admin](https://quessa.io/jobs/help-desk-admin-parallel-web-systems-1a552df6?utm_source=github) | Parallel Web Systems | San Francisco or Palo Alto | $120k to $170k | Visa sponsorships | Dec 30 |
 | [Backend Engineer - Intercom](https://quessa.io/jobs/backend-engineer-intercom-verkada-28023007?utm_source=github) | Verkada | San Mateo, CA United States | $125k to $160k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 28 |
 | [SAP Engineer](https://quessa.io/jobs/sap-engineer-conduct-05f9dcec?utm_source=github) | Conduct | NYC |  | We want to speak to talent from across the world, and we're able to sponsor visas in most cases. | Dec 23 |
 | [AI Software Engineer](https://quessa.io/jobs/ai-software-engineer-openart-ai-5d960a44?utm_source=github) | OpenArt AI | San Carlos, California | $180k to $210k | Visa sponsorship available. | Dec 23 |
@@ -35,10 +36,10 @@ _Updated December 30, 2026._
 | [Senior AI Software Engineer](https://quessa.io/jobs/senior-ai-software-engineer-openart-ai-37164e95?utm_source=github) | OpenArt AI ([3 more](https://quessa.io/companies/openart-ai?utm_source=github)) | San Carlos, California | $200k to $230k | Visa sponsorship available. | Dec 23 |
 | [Site Reliability Engineer, CoreOS](https://quessa.io/jobs/site-reliability-engineer-coreos-ford-le-73971?utm_source=github) | Ford | Redford, MI | $85k to $143k | Visa sponsorship is available for this position. | Dec 22 |
 | [Staff Systems Integration Engineer - IVI Software](https://quessa.io/jobs/staff-systems-integration-engineer-ivi-software-ford-le-75750?utm_source=github) | Ford | Long Beach, CA | $150k to $284k | Visa sponsorship is available for this position. | Dec 21 |
-| [Senior Vehicle Access Embedded Software Engineer](https://quessa.io/jobs/senior-vehicle-access-embedded-software-engineer-ford-le-75756?utm_source=github) | Ford ([24 more](https://quessa.io/companies/ford?utm_source=github)) | Palo Alto, CA | $139k to $233k | Visa sponsorship is available for this position. | Dec 21 |
+| [Senior Vehicle Access Embedded Software Engineer](https://quessa.io/jobs/senior-vehicle-access-embedded-software-engineer-ford-le-75756?utm_source=github) | Ford ([21 more](https://quessa.io/companies/ford?utm_source=github)) | Palo Alto, CA | $139k to $233k | Visa sponsorship is available for this position. | Dec 21 |
 | [Forward Deployed Engineer Intern](https://quessa.io/jobs/forward-deployed-engineer-intern-eulerity-37533006?utm_source=github) | Eulerity | New York, New York |  | Candidates requiring visa sponsorship are welcome to apply | Dec 18 |
 | [Head of Developer Relations Engineer](https://quessa.io/jobs/head-of-developer-relations-engineer-parallel-web-systems-79318fd1?utm_source=github) | Parallel Web Systems | San Francisco or Palo Alto; New York, New… | $300k to $350k | Visa sponsorships | Dec 17 |
-| [Developer Relations Engineer](https://quessa.io/jobs/developer-relations-engineer-parallel-web-systems-76d97b76?utm_source=github) | Parallel Web Systems | San Francisco or Palo Alto; New York, New… | $190k to $250k | Visa sponsorships | Dec 17 |
+| [Developer Relations Engineer](https://quessa.io/jobs/developer-relations-engineer-parallel-web-systems-76d97b76?utm_source=github) | Parallel Web Systems ([7 more](https://quessa.io/companies/parallel-web-systems?utm_source=github)) | San Francisco or Palo Alto; New York, New… | $190k to $250k | Visa sponsorships | Dec 17 |
 | [Automation System Administration (Exacta WES Technical Owner)](https://quessa.io/jobs/automation-system-administration-exacta-wes-technical-owner-ivy-enterprises-inc-ay-r4427?utm_source=github) | Kiss Beauty Group | USA, GA, Ellabell, Distribution Center 1 |  | Visa Sponsorships (100% paid by the company) i.e., New H-1B, H-1B Transfer, O-1, and Green Card | Dec 15 |
 | [Web Development Engineer Intern](https://quessa.io/jobs/web-development-engineer-intern-eulerity-35861006?utm_source=github) | Eulerity | New York, New York |  | Candidates requiring visa sponsorship are welcome to apply | Dec 11 |
 | [Software Engineer, Autonomous Lab](https://quessa.io/jobs/software-engineer-autonomous-lab-periodic-labs-190a8481?utm_source=github) | Periodic Labs | Menlo Park, CA | $300k to $350k | Visa sponsorship: Yes, we sponsor visas. | Dec 11 |
@@ -52,15 +53,13 @@ _Updated December 30, 2026._
 | [Senior IT Systems Engineer](https://quessa.io/jobs/senior-it-systems-engineer-david-ai-7ddda623?utm_source=github) | David AI | San Francisco | $130k to $190k | We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. | Dec 4 |
 | [Software Engineer, Systems Generalist](https://quessa.io/jobs/software-engineer-systems-generalist-thinking-machines-lab-2f6a72a6?utm_source=github) | Thinking Machines Lab | San Francisco; New York | $300k to $400k | Visa sponsorship: We sponsor visas. | Dec 4 |
 | [Software Engineer, Infrastructure](https://quessa.io/jobs/software-engineer-infrastructure-thinking-machines-lab-13328ed9?utm_source=github) | Thinking Machines Lab | San Francisco; New York | $300k to $400k | Visa sponsorship: We sponsor visas. | Dec 4 |
-| [GRC Engineer](https://quessa.io/jobs/grc-engineer-verkada-16547007?utm_source=github) | Verkada ([15 more](https://quessa.io/companies/verkada?utm_source=github)) | San Mateo, CA United States | $200k to $250k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 3 |
+| [GRC Engineer](https://quessa.io/jobs/grc-engineer-verkada-16547007?utm_source=github) | Verkada ([13 more](https://quessa.io/companies/verkada?utm_source=github)) | San Mateo, CA United States | $200k to $250k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 3 |
 | [Specialist WMS System Administrator](https://quessa.io/jobs/specialist-wms-system-administrator-ivy-enterprises-inc-ay-r3651?utm_source=github) | Kiss Beauty Group | USA, GA, Ellabell, Distribution Center 1 |  | Visa Sponsorships (100% paid by the company) i.e., New H-1B, H-1B Transfer, O-1, and Green Card | Dec 3 |
-| [Software Engineer, Safety Platform](https://quessa.io/jobs/software-engineer-safety-platform-thinking-machines-lab-b1138131?utm_source=github) | Thinking Machines Lab ([5 more](https://quessa.io/companies/thinking-machines-lab?utm_source=github)) | San Francisco | $300k to $350k | Visa sponsorship: We sponsor visas. | Dec 3 |
+| [Software Engineer, Safety Platform](https://quessa.io/jobs/software-engineer-safety-platform-thinking-machines-lab-b1138131?utm_source=github) | Thinking Machines Lab ([2 more](https://quessa.io/companies/thinking-machines-lab?utm_source=github)) | San Francisco | $300k to $350k | Visa sponsorship: We sponsor visas. | Dec 3 |
 | [Senior DevOps Engineer, Platform Infrastructure](https://quessa.io/jobs/senior-devops-engineer-platform-infrastructure-merciv-c75a45e8?utm_source=github) | Merciv | New York City | $160k to $225k | Visa sponsorship available | Dec 2 |
 | [Senior Controls Engineer](https://quessa.io/jobs/senior-controls-engineer-periodic-labs-e5d69de5?utm_source=github) | Periodic Labs | Menlo Park, CA | $200k to $250k | Visa sponsorship: Yes, we sponsor visas. | Nov 30 |
-| [Help Desk Admin](https://quessa.io/jobs/help-desk-admin-parallel-web-systems-e3cc2580?utm_source=github) | Parallel Web Systems ([6 more](https://quessa.io/companies/parallel-web-systems?utm_source=github)) | New York, New York; Palo Alto, California | $120k to $170k | Visa sponsorships | Nov 30 |
 | [Senior Embedded Software Engineer (C++) - Hardware Safety](https://quessa.io/jobs/senior-embedded-software-engineer-c-hardware-safety-latitude-ai-8395533?utm_source=github) | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI… | $160k to $240k | Visa sponsorship is available for this position. | Nov 17 |
 | [Member of Technical Staff](https://quessa.io/jobs/member-of-technical-staff-tavi-3ee91de2?utm_source=github) | Tavi | New York City | $200k to $300k | Visa: We sponsor visas and support you through the immigration process. | Nov 17 |
-| [Senior Software Engineer (C++) - Sensor Pipelines](https://quessa.io/jobs/senior-software-engineer-c-sensor-pipelines-latitude-ai-8393140?utm_source=github) | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI | $179k to $269k | Visa sponsorship is available for this position. | Nov 16 |
 
 ## Data and AI
 
@@ -106,21 +105,21 @@ _Updated December 30, 2026._
 | [Assistant Manager, Product Development](https://quessa.io/jobs/assistant-manager-product-development-ivy-enterprises-inc-ay-r4441?utm_source=github) | Kiss Beauty Group | USA, NY, Port Washington, HQ |  | Visa Sponsorships (100% paid by the company) i.e., New H-1B, H-1B Transfer, O-1, and Green Card | Dec 4 |
 | [Brand & Visual Designer](https://quessa.io/jobs/brand-visual-designer-hud-0073a0ae?utm_source=github) | HUD | San Francisco; Singapore; Remote | $130k to $225k | Visa Sponsorship: We provide support for relocation and visas for strong full-time candidates to the US or Singapore. | Dec 2 |
 | [Technical Program Manager - Design Concept Engineering](https://quessa.io/jobs/technical-program-manager-design-concept-engineering-ford-le-74573?utm_source=github) | Ford ([1 more](https://quessa.io/companies/ford?utm_source=github)) | Long Beach, CA | $139k to $233k | Visa sponsorship is available for this position. | Nov 24 |
-| [Art Director, Package and Graphic Design](https://quessa.io/jobs/art-director-package-and-graphic-design-ivy-enterprises-inc-ay-r3868?utm_source=github) | Kiss Beauty Group | USA, NY, Port Washington, HQ |  | Visa Sponsorships (100% paid by the company) i.e., New H-1B, H-1B Transfer, O-1, and Green Card | Nov 16 |
-| [Technical Program Manager](https://quessa.io/jobs/technical-program-manager-thinking-machines-lab-4d51a218?utm_source=github) | Thinking Machines Lab | San Francisco | $350k to $450k | Visa sponsorship: We support visa sponsorship and work with candidates through the process. | Nov 16 |
 
 ## Healthcare
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Psychiatry - OP/PHP/Residential - Wauwatosa, WI](https://quessa.io/jobs/psychiatry-op-php-residential-wauwatosa-wi-advocate-health-wi-20365?utm_source=github) | Advocate Health | Aurora Psychiatric Hospital |  | H1B visa support | Dec 31 |
+| [Physician - Gastroenterology](https://quessa.io/jobs/physician-gastroenterology-christus-health-g-239781?utm_source=github) | CHRISTUS Health | LA, Alexandria |  | J-1 Sponsorship Available | Dec 30 |
+| [Occupational Therapist](https://quessa.io/jobs/occupational-therapist-bmr-health-services-erapist?utm_source=github) | BMR Health Services | OT Credential for CA/willing to obtain! |  | H1B and Green Card Sponsorship (OPT candidates welcome) | Dec 30 |
+| [Physician - Cardiac Electrophysiologist (EP)](https://quessa.io/jobs/physician-cardiac-electrophysiologist-ep-christus-health-rg-71006?utm_source=github) | CHRISTUS Health | LA, Alexandria |  | J-1 Sponsorship Available | Dec 30 |
 | [Physician - Podiatry: BMG Twin Rivers Orthopedics](https://quessa.io/jobs/physician-podiatry-bmg-twin-rivers-orthopedics-baptist-le-48438?utm_source=github) | baptist | McKenzie, TN |  | Will support J-1 and H1b waivers | Dec 29 |
 | [Physician - Endocrinology: BMG Oxford Endocrine Clinic](https://quessa.io/jobs/physician-endocrinology-bmg-oxford-endocrine-clinic-baptist-le-48439?utm_source=github) | baptist | Oxford, MS |  | Baptist Medical Group can sponsor J-1 and H-1B visa waivers for this position through the DRA | Dec 29 |
 | [Orthopedic Trauma Surgeon](https://quessa.io/jobs/orthopedic-trauma-surgeon-united-health-services-hospitals-00007326?utm_source=github) | United Health Services Hospitals | Vestal, NY | $685k to $965k | Accepts H1B and J1 Visa | Dec 24 |
 | [Orthopedic Shoulder Surgeon](https://quessa.io/jobs/orthopedic-shoulder-surgeon-united-health-services-hospitals-012035-1?utm_source=github) | United Health Services Hospitals | Vestal, NY | $685k to $965k | Immigration Assistance: Accepts U.S. J1 & H1B Visas | Dec 24 |
 | [Gastroenterologist](https://quessa.io/jobs/gastroenterologist-united-health-services-hospitals-015844-1?utm_source=github) | United Health Services Hospitals ([5 more](https://quessa.io/companies/united-health-services-hospitals?utm_source=github)) | Binghamton, NY | $600k to $750k | Full Time Accepts H1B & J1 Visas | Dec 24 |
-| [Primary Care Physician](https://quessa.io/jobs/primary-care-physician-hartford-healthcare-medical-group-hysician?utm_source=github) | Hartford HealthCare Medical Group | Thomaston |  | Work authorization: H1B cap-exempt organization | Dec 19 |
 | [Ophthalmology Physician Division Chief](https://quessa.io/jobs/ophthalmology-physician-division-chief-bassett-healthcare-network-1e83a688?utm_source=github) | Bassett Healthcare Network | Cooperstown | $450k to $575k | Visa sponsorship available – J-1 and H-1B candidates welcome to apply | Dec 16 |
-| [Primary Care Physician/Glastonbury PC](https://quessa.io/jobs/primary-care-physician-glastonbury-pc-hartford-healthcare-medical-group-nbury-pc?utm_source=github) | Hartford HealthCare Medical Group | Glastonbury |  | H-1B Cap-Exempt Sponsorship Available | Dec 11 |
 | [MEDICAL DOCTOR](https://quessa.io/jobs/medical-doctor-montefiore-medical-center-y-224803?utm_source=github) | Montefiore Medical Center | 4234 Bronx Boulevard | $106k to $132k | J1 waivers and H1B visas available | Dec 11 |
 | [Physician - General Surgery: BMG Golden Triangle](https://quessa.io/jobs/physician-general-surgery-bmg-golden-triangle-baptist-le-47285?utm_source=github) | baptist | Columbus, MS | $400k to $450k | J1 and H1B visas are available | Dec 7 |
 | [Pediatric Anesthesiologist](https://quessa.io/jobs/pediatric-anesthesiologist-le03-valley-children-s-specialty-medical-group-jr200244?utm_source=github) | LE03 Valley Children's Specialty… | Madera, CA |  | J-1 and H1B visa sponsorship | Dec 7 |
@@ -131,12 +130,12 @@ _Updated December 30, 2026._
 | [Cardiology Physician (Non-Invasive) Northern Region](https://quessa.io/jobs/cardiology-physician-non-invasive-northern-region-bassett-healthcare-network-b918cc97?utm_source=github) | Bassett Healthcare Network ([2 more](https://quessa.io/companies/bassett-healthcare-network?utm_source=github)) | Little Falls | $634k to $758k | Visa Sponsorship Available - J-1 and H-1B candidates welcome to apply | Nov 18 |
 | [Member of Technical Staff, Biostatistics & Trial Design](https://quessa.io/jobs/member-of-technical-staff-biostatistics-trial-design-latchbio-79c6b04c?utm_source=github) | LatchBio | San Francisco |  | Visa sponsorship and relocation assistance | Nov 17 |
 | [Member of Technical Staff, Clinical Development](https://quessa.io/jobs/member-of-technical-staff-clinical-development-latchbio-c04d0452?utm_source=github) | LatchBio | San Francisco |  | Visa sponsorship and relocation assistance | Nov 17 |
-| [Interventional Cardiologist - INTEGRIS Health Grove Hospital](https://quessa.io/jobs/interventional-cardiologist-integris-health-grove-hospital-integris-health-e-118384?utm_source=github) | INTEGRIS Health | Grove, OK |  | Visa Sponsorship | Nov 16 |
 
 ## Finance
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Cost Analyst](https://quessa.io/jobs/cost-analyst-fii-analyst?utm_source=github) | FII | Houston, TX |  | Open to candidates requiring work sponsorship (OPT/CPT/H-1B). | Dec 31 |
 | [Senior Accountant](https://quessa.io/jobs/senior-accountant-openart-ai-8b990410?utm_source=github) | OpenArt AI | San Carlos, California | $100k to $125k | Visa sponsorship available | Dec 15 |
 | [Billing Operations Specialist](https://quessa.io/jobs/billing-operations-specialist-fal-a134d57f?utm_source=github) | fal | San Francisco | $100k to $140k | We offer visa sponsorship and will help you relocate to San Francisco. | Dec 4 |
 | [QuantFocus: Performance Research (2027)](https://quessa.io/jobs/quantfocus-performance-research-2027-optiver-48242002?utm_source=github) | Optiver | Chicago, Illinois |  | Optiver is supportive of US immigration sponsorship for this role. | Dec 4 |
@@ -173,6 +172,7 @@ _Updated December 30, 2026._
 | [Head of Sales - Inference](https://quessa.io/jobs/head-of-sales-inference-prime-intellect-53f9f1dd?utm_source=github) | Prime Intellect | Remote, San Francisco; United States | $275k to $420k | Visa sponsorship and relocation support. | Dec 11 |
 | [Sales Manager](https://quessa.io/jobs/sales-manager-dualentry-fda5da33?utm_source=github) | DualEntry | New York City | $160k to $220k | Visa & permanent residence sponsorship | Dec 10 |
 | [GTM Engineer](https://quessa.io/jobs/gtm-engineer-wafer-c6f5ed56?utm_source=github) | Wafer | San Francisco |  | Visa sponsorship available. | Dec 9 |
+| [Membership Director](https://quessa.io/jobs/membership-director-aurora-8e04d903?utm_source=github) | AURORA | New York |  | Visa support and international relocation packages available | Dec 9 |
 | [Business Development Representative](https://quessa.io/jobs/business-development-representative-dualentry-616e9d81?utm_source=github) | DualEntry | New York City | $75k to $95k | Visa & permanent residence sponsorship | Dec 2 |
 | [Sales Data Associate](https://quessa.io/jobs/sales-data-associate-verkada-13274007?utm_source=github) | Verkada | San Mateo, CA United States | $120k to $150k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 1 |
 | [GTM, AI-Native](https://quessa.io/jobs/gtm-ai-native-parallel-web-systems-277f354d?utm_source=github) | Parallel Web Systems | San Francisco or Palo Alto; New York, New… | $100k to $150k | Visa sponsorships | Nov 24 |
@@ -185,6 +185,8 @@ _Updated December 30, 2026._
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Workplace Coordinator](https://quessa.io/jobs/workplace-coordinator-parallel-web-systems-c07529aa?utm_source=github) | Parallel Web Systems | Palo Alto, California | $100k to $135k | Visa sponsorships | Dec 30 |
+| [Workplace Coordinator](https://quessa.io/jobs/workplace-coordinator-parallel-web-systems-386ebd1c?utm_source=github) | Parallel Web Systems | New York, New York | $100k to $135k | Visa sponsorships | Dec 30 |
 | [Assistant Project Manager](https://quessa.io/jobs/assistant-project-manager-aecom-69235271?utm_source=github) | AECOM | Winter Park |  | Sponsorship is available for this position. | Dec 29 |
 | [Construction Assistant Project Manager](https://quessa.io/jobs/construction-assistant-project-manager-aecom-69232929?utm_source=github) | AECOM | Albany |  | Sponsorship is available for this position. | Dec 29 |
 | [Manager, Pricing & Commercial Operations](https://quessa.io/jobs/manager-pricing-commercial-operations-verkada-26397007?utm_source=github) | Verkada | New York City, NY United States | $165k to $200k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 14 |
@@ -214,7 +216,6 @@ _Updated December 30, 2026._
 | --- | --- | --- | --- | --- | --- |
 | [Head of Deployments](https://quessa.io/jobs/head-of-deployments-david-ai-ea034147?utm_source=github) | David AI | San Francisco | $260k to $320k | We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. | Nov 18 |
 | [Senior Customer Support Engineer](https://quessa.io/jobs/senior-customer-support-engineer-collibra-8396720?utm_source=github) | Collibra | Raleigh, North Carolina | $104k to $130k | This position is eligible for visa sponsorship | Nov 17 |
-| [Founding Forward Deployed Engineer (FDE)](https://quessa.io/jobs/founding-forward-deployed-engineer-fde-goaly-bb9f1616?utm_source=github) | Goaly | Palo Alto, CA |  | Visa sponsorship: H-1B and OPT/CPT support available, with immigration counsel. | Nov 16 |
 
 ## Legal
 
@@ -230,7 +231,7 @@ _Updated December 30, 2026._
 | --- | --- | --- | --- | --- | --- |
 | [Staff HV Electrical System Validation Engineer](https://quessa.io/jobs/staff-hv-electrical-system-validation-engineer-ford-le-74455?utm_source=github) | Ford | Allen Park, MI, United States; Long Beach, CA | $133k to $251k | Visa sponsorship is available for this position. | Dec 28 |
 | [Director of Electrical Hardware](https://quessa.io/jobs/director-of-electrical-hardware-ford-le-75957?utm_source=github) | Ford | Long Beach, CA |  | Visa sponsorship is available for this position. | Dec 27 |
-| [Team Manager-Innovation](https://quessa.io/jobs/team-manager-innovation-ford-le-74594?utm_source=github) | Ford ([26 more](https://quessa.io/companies/ford?utm_source=github)) | Avon Lake, OH | $116k to $218k | Visa sponsorship is available for this position. | Dec 24 |
+| [Team Manager-Innovation](https://quessa.io/jobs/team-manager-innovation-ford-le-74594?utm_source=github) | Ford ([23 more](https://quessa.io/companies/ford?utm_source=github)) | Avon Lake, OH | $116k to $218k | Visa sponsorship is available for this position. | Dec 24 |
 | [Hardware Engineer (Summer Co-Op 2027)](https://quessa.io/jobs/hardware-engineer-summer-co-op-2027-verkada-31186007?utm_source=github) | Verkada | San Mateo, CA United States |  | We do sponsor and take over sponsorship of employment visas for this role. | Dec 21 |
 | [Product Design Mechanical Engineer (Summer Co-op)](https://quessa.io/jobs/product-design-mechanical-engineer-summer-co-op-verkada-26620007?utm_source=github) | Verkada | San Mateo, CA United States |  | We do sponsor and take over sponsorship of employment visas for this role. | Dec 18 |
 | [Forward Deployed Creatives](https://quessa.io/jobs/forward-deployed-creatives-openart-ai-ebd9d1d0?utm_source=github) | OpenArt AI | San Carlos, California | $150k to $200k | Visa sponsorship is available. | Dec 18 |
@@ -242,7 +243,7 @@ _Updated December 30, 2026._
 | [Shop Lead](https://quessa.io/jobs/shop-lead-fab2-1778d6e7?utm_source=github) | Fab2 | Lockhart |  | Visa Sponsorship | Dec 14 |
 | [Member of Technical Staff, Molecular Simulation & Statistical Mechanics](https://quessa.io/jobs/member-of-technical-staff-molecular-simulation-statistical-mechanics-latchbio-7e03ea9c?utm_source=github) | LatchBio | San Francisco |  | Visa sponsorship and relocation assistance | Dec 11 |
 | [Member of Technical Staff, Optical Engineering & Photonics](https://quessa.io/jobs/member-of-technical-staff-optical-engineering-photonics-latchbio-8d206bdb?utm_source=github) | LatchBio | San Francisco |  | Visa sponsorship and relocation assistance | Dec 11 |
-| [Member of Technical Staff, Antibody Engineering & Design](https://quessa.io/jobs/member-of-technical-staff-antibody-engineering-design-latchbio-c4d34ded?utm_source=github) | LatchBio ([15 more](https://quessa.io/companies/latchbio?utm_source=github)) | San Francisco |  | Visa sponsorship and relocation assistance | Dec 11 |
+| [Member of Technical Staff, Antibody Engineering & Design](https://quessa.io/jobs/member-of-technical-staff-antibody-engineering-design-latchbio-c4d34ded?utm_source=github) | LatchBio ([14 more](https://quessa.io/companies/latchbio?utm_source=github)) | San Francisco |  | Visa sponsorship and relocation assistance | Dec 11 |
 | [Staff BESS Structural Engineer](https://quessa.io/jobs/staff-bess-structural-engineer-black-veatch-6852233?utm_source=github) | Black & Veatch | Greenwood Village, CO, US, Houston, TX… | $120k to $201k | Visa Sponsorship Available:Yes | Dec 10 |
 | [Hospitality & Property Operations Associate](https://quessa.io/jobs/hospitality-property-operations-associate-ivy-enterprises-inc-ay-r4438?utm_source=github) | Kiss Beauty Group | USA, NY, Mill Neck, KISS Village |  | Visa Sponsorships (100% paid by the company) i.e., New H-1B, H-1B Transfer, O-1, and Green Card | Dec 9 |
 | [Hardware Engineer](https://quessa.io/jobs/hardware-engineer-verkada-21096007?utm_source=github) | Verkada | San Mateo, CA United States | $112k to $210k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 8 |
