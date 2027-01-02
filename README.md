@@ -1,28 +1,28 @@
 # H1B jobs: US employers that sponsor visas, updated daily
 
-**250 open jobs at 55 employers. Each one says it sponsors, and you can read the sentence before you apply.**
+**299 open jobs at 65 employers. Each one says it sponsors, and you can read the sentence before you apply.**
 
 Every job comes from the employer's own careers site. Closed jobs come off. Employers that say nothing about visas aren't here, and neither
 are recruiters or employers that sponsor "but not for every role".
 
-_Updated January 1, 2027._
+_Updated January 2, 2027._
 
 [See all H1B jobs on Quessa](https://quessa.io/h1b-jobs?utm_source=github) · [OPT jobs](https://quessa.io/opt-jobs?utm_source=github) · [Cap-exempt jobs](https://quessa.io/cap-exempt-jobs?utm_source=github) · [Match your CV to them, free](https://quessa.io/me?utm_source=github)
 
 ## Fields
 
 - [Software and engineering](#software-and-engineering): 74
-- [Data and AI](#data-and-ai): 22
-- [Product](#product): 14
-- [Healthcare](#healthcare): 24
-- [Finance](#finance): 7
-- [Marketing](#marketing): 19
-- [Sales](#sales): 14
-- [Operations](#operations): 16
+- [Data and AI](#data-and-ai): 31
+- [Product](#product): 15
+- [Healthcare](#healthcare): 48
+- [Finance](#finance): 8
+- [Marketing](#marketing): 20
+- [Sales](#sales): 12
+- [Operations](#operations): 17
 - [People and recruiting](#people-and-recruiting): 3
-- [Customer support](#customer-support): 2
+- [Customer support](#customer-support): 1
 - [Legal](#legal): 3
-- [Hardware, science and everything else](#hardware-science-and-everything-else): 52
+- [Hardware, science and everything else](#hardware-science-and-everything-else): 67
 
 ## Software and engineering
 
@@ -63,7 +63,13 @@ _Updated January 1, 2027._
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Director, Data Science in Quantitative Biosciences, Data Governance](https://quessa.io/jobs/director-data-science-in-quantitative-biosciences-data-governance-merck-sharp-doh-vernance?utm_source=github) | Merck | Boston | $194k to $306k | VISA Sponsorship: Yes | Dec 31 |
+| [Postdoctoral Researcher in Computational Biology and Machine Learning](https://quessa.io/jobs/postdoctoral-researcher-in-computational-biology-and-machine-learning-the-univers-learning?utm_source=github) | The University of Virginia | Charlottesville |  | This position will sponsor applicants for work visas who meet the qualifications. | Dec 30 |
+| [Postdoctoral Research Associate in Statistical Genetics](https://quessa.io/jobs/postdoctoral-research-associate-in-statistical-genetics-the-university-of-virgini-genetics?utm_source=github) | The University of Virginia | Charlottesville |  | Visa sponsorship is available. | Dec 30 |
 | [Member of Technical Staff - Evals & Environments, New Graduates](https://quessa.io/jobs/member-of-technical-staff-evals-environments-new-graduates-preference-model-703463b6?utm_source=github) | Preference Model | San Francisco | $165k to $200k | Visa sponsorship & relocation support available | Dec 29 |
+| [Postdoc Research Associate, Genome Sciences](https://quessa.io/jobs/postdoc-research-associate-genome-sciences-the-university-of-virginia-sciences?utm_source=github) | The University of Virginia | Charlottesville |  | This position will sponsor applicants for work visa who meet the qualifications. | Dec 27 |
+| [Director, Data Science (Translational PK/PD)](https://quessa.io/jobs/director-data-science-translational-pk-pd-merck-sharp-dohme-al-pk-pd?utm_source=github) | Merck | South San Francisco, United States of… | $260k to $410k | VISA Sponsorship: Yes | Dec 26 |
+| [Senior Diector - Pharmacometrics, QP2 - Oncology](https://quessa.io/jobs/senior-diector-pharmacometrics-qp2-oncology-merck-sharp-dohme-oncology?utm_source=github) | Merck ([3 more](https://quessa.io/companies/merck-sharp-dohme?utm_source=github)) | Rahway, United States of America; West Point | $210k to $331k | VISA Sponsorship: Yes | Dec 26 |
 | [Machine Learning Engineer, Perception and Autonomy](https://quessa.io/jobs/machine-learning-engineer-perception-and-autonomy-latitude-ai-8506487?utm_source=github) | Latitude AI | Pittsburgh, PA, Palo Alto, CA, Detroit, MI… | $128k to $276k | Visa sponsorship is available for this position. | Dec 21 |
 | [Member of Technical Staff - Research Engineer, Evals](https://quessa.io/jobs/member-of-technical-staff-research-engineer-evals-preference-model-4b508507?utm_source=github) | Preference Model | San Francisco | $200k to $350k | Visa sponsorship & relocation support available | Dec 21 |
 | [AI/ML Engineer](https://quessa.io/jobs/ai-ml-engineer-dulo-technologies-398dc003?utm_source=github) | Dulo Technologies | San Francisco | $165k to $350k | Immigration support: full visa sponsorship and day-1 green card sponsorship | Dec 16 |
@@ -90,6 +96,7 @@ _Updated January 1, 2027._
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Product Manager - HYBRID](https://quessa.io/jobs/product-manager-hybrid-reachmobi-oohr-290?utm_source=github) | ReachMobi | Bonita Springs, Florida |  | Sponsorship available | Dec 29 |
 | [AI-First Product Manager Intern](https://quessa.io/jobs/ai-first-product-manager-intern-eulerity-37530006?utm_source=github) | Eulerity | New York, New York |  | Candidates requiring visa sponsorship are welcome to apply | Dec 18 |
 | [Technical Program Manager](https://quessa.io/jobs/technical-program-manager-voltai-70634ffc?utm_source=github) | Voltai | Palo Alto Office |  | Visa sponsorship available. | Dec 16 |
 | [Senior Exterior Designer](https://quessa.io/jobs/senior-exterior-designer-ford-le-75077?utm_source=github) | Ford | Dearborn, MI | $87k to $145k | Visa sponsorship is available for this position. | Dec 15 |
@@ -108,30 +115,46 @@ _Updated January 1, 2027._
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Pediatric Surgeon](https://quessa.io/jobs/pediatric-surgeon-ascension-surgeon?utm_source=github) | Ascension | Tulsa |  | Visa sponsorship opportunities with full legal support | Jan 1 |
+| [Associate Scientist, Post Doc Fellow- Epidemiology](https://quessa.io/jobs/associate-scientist-post-doc-fellow-epidemiology-merck-sharp-dohme-emiology?utm_source=github) | Merck | West Point | $82k to $92k | VISA Sponsorship: Yes | Jan 1 |
 | [Psychiatry - OP/PHP/Residential - Wauwatosa, WI](https://quessa.io/jobs/psychiatry-op-php-residential-wauwatosa-wi-advocate-health-wi-20365?utm_source=github) | Advocate Health | Aurora Psychiatric Hospital |  | H1B visa support | Dec 31 |
+| [Senior Principal Scientist Veterinary Pathologist Board Certified](https://quessa.io/jobs/senior-principal-scientist-veterinary-pathologist-board-certified-merck-sharp-doh-ertified?utm_source=github) | Merck | West Point | $232k to $365k | VISA Sponsorship: Yes | Dec 31 |
+| [Psychiatrist Job Opportunity – Myrtle Beach, SC / Inpatient Psychiatry…](https://quessa.io/jobs/psychiatrist-job-opportunity-myrtle-beach-sc-inpatient-psychiatry-academic-psychi-3887197?utm_source=github) | ALLY Psychiatry Career Page | Myrtle Beach, SC | $300k to $350k | We also welcome J1 and H1b visa candidates to apply. | Dec 31 |
 | [Physician - Gastroenterology](https://quessa.io/jobs/physician-gastroenterology-christus-health-g-239781?utm_source=github) | CHRISTUS Health | LA, Alexandria |  | J-1 Sponsorship Available | Dec 30 |
+| [Rheumatologist](https://quessa.io/jobs/rheumatologist-ascension-tologist?utm_source=github) | Ascension | Tulsa |  | Visa sponsorship opportunities with full legal support | Dec 30 |
 | [Occupational Therapist](https://quessa.io/jobs/occupational-therapist-bmr-health-services-erapist?utm_source=github) | BMR Health Services | OT Credential for CA/willing to obtain! |  | H1B and Green Card Sponsorship (OPT candidates welcome) | Dec 30 |
 | [Physician - Cardiac Electrophysiologist (EP)](https://quessa.io/jobs/physician-cardiac-electrophysiologist-ep-christus-health-rg-71006?utm_source=github) | CHRISTUS Health | LA, Alexandria |  | J-1 Sponsorship Available | Dec 30 |
 | [Physician - Podiatry: BMG Twin Rivers Orthopedics](https://quessa.io/jobs/physician-podiatry-bmg-twin-rivers-orthopedics-baptist-le-48438?utm_source=github) | baptist | McKenzie, TN |  | Will support J-1 and H1b waivers | Dec 29 |
 | [Physician - Endocrinology: BMG Oxford Endocrine Clinic](https://quessa.io/jobs/physician-endocrinology-bmg-oxford-endocrine-clinic-baptist-le-48439?utm_source=github) | baptist | Oxford, MS |  | Baptist Medical Group can sponsor J-1 and H-1B visa waivers for this position through the DRA | Dec 29 |
+| [Physician - General Neurology - Holland and Zeeland, MI](https://quessa.io/jobs/physician-general-neurology-holland-and-zeeland-mi-corewell-health-eland-mi?utm_source=github) | Corewell Health | Grand Rapids, United States of America… |  | Visa Status: H1B visa accepted | Dec 28 |
 | [Family or Internal Medicine Physician](https://quessa.io/jobs/family-or-internal-medicine-physician-healthfirst-family-care-center-inc-4111036?utm_source=github) | HealthFirst Family Care Center, Inc. | Fall River, MA | $227k to $258k | J-1/H1B VISA assistance | Dec 28 |
+| [Psychiatrist Job Opportunity – Outpatient Psychiatry & TMS / Birmingham…](https://quessa.io/jobs/psychiatrist-job-opportunity-outpatient-psychiatry-tms-birmingham-pelham-al-j1-h1-4162376?utm_source=github) | ALLY Psychiatry Career Page | Pelham, AL |  | Ally Psychiatry is also happy to welcome and support J1 and H1b visa candidates to apply. | Dec 28 |
+| [Inpatient Psychiatrist– Birmingham, AL / Visa Sponsorship Available](https://quessa.io/jobs/inpatient-psychiatrist-birmingham-al-visa-sponsorship-available-ally-psychiatry-c-4301065?utm_source=github) | ALLY Psychiatry Career Page ([1 more](https://quessa.io/companies/ally-psychiatry-career-page?utm_source=github)) | Birmingham, AL |  | We also welcome J1 and H1b candidates to apply! | Dec 28 |
+| [Director – Pharmacometrics, Quantitative Pharmacology and Pharmacometrics…](https://quessa.io/jobs/director-pharmacometrics-quantitative-pharmacology-and-pharmacometrics-oncology-m-oncology?utm_source=github) | Merck ([6 more](https://quessa.io/companies/merck-sharp-dohme?utm_source=github)) | Rahway, United States of America; West Point | $191k to $300k | VISA Sponsorship: Yes | Dec 25 |
 | [Orthopedic Trauma Surgeon](https://quessa.io/jobs/orthopedic-trauma-surgeon-united-health-services-hospitals-00007326?utm_source=github) | United Health Services Hospitals | Vestal, NY | $685k to $965k | Accepts H1B and J1 Visa | Dec 24 |
 | [Orthopedic Shoulder Surgeon](https://quessa.io/jobs/orthopedic-shoulder-surgeon-united-health-services-hospitals-012035-1?utm_source=github) | United Health Services Hospitals | Vestal, NY | $685k to $965k | Immigration Assistance: Accepts U.S. J1 & H1B Visas | Dec 24 |
 | [Gastroenterologist](https://quessa.io/jobs/gastroenterologist-united-health-services-hospitals-015844-1?utm_source=github) | United Health Services Hospitals ([5 more](https://quessa.io/companies/united-health-services-hospitals?utm_source=github)) | Binghamton, NY | $600k to $750k | Full Time Accepts H1B & J1 Visas | Dec 24 |
 | [Ophthalmology Physician Division Chief](https://quessa.io/jobs/ophthalmology-physician-division-chief-bassett-healthcare-network-1e83a688?utm_source=github) | Bassett Healthcare Network | Cooperstown | $450k to $575k | Visa sponsorship available – J-1 and H-1B candidates welcome to apply | Dec 16 |
 | [MEDICAL DOCTOR](https://quessa.io/jobs/medical-doctor-montefiore-medical-center-y-224803?utm_source=github) | Montefiore Medical Center | 4234 Bronx Boulevard | $106k to $132k | J1 waivers and H1B visas available | Dec 11 |
+| [Registered Dietitian](https://quessa.io/jobs/registered-dietitian-tri-cities-community-health-4210057?utm_source=github) | Tri-Cities Community Health | Pasco, WA | $61k to $82k | Sponsorship for J-1/H-1B Visas, facilitating international providers | Dec 9 |
+| [Dentist](https://quessa.io/jobs/dentist-tri-cities-community-health-4510879?utm_source=github) | Tri-Cities Community Health | Pasco, WA | $164k to $221k | Sponsorship for J-1/H-1B Visas, facilitating international providers | Dec 9 |
 | [Physician - General Surgery: BMG Golden Triangle](https://quessa.io/jobs/physician-general-surgery-bmg-golden-triangle-baptist-le-47285?utm_source=github) | baptist | Columbus, MS | $400k to $450k | J1 and H1B visas are available | Dec 7 |
+| [Pediatric Anesthesiologist](https://quessa.io/jobs/pediatric-anesthesiologist-valley-children-s-specialty-medical-group-7bb3630e?utm_source=github) | Valley Children's Specialty Medical… | Madera |  | J-1 and H1B visa sponsorship | Dec 7 |
 | [Pediatric Anesthesiologist](https://quessa.io/jobs/pediatric-anesthesiologist-le03-valley-children-s-specialty-medical-group-jr200244?utm_source=github) | LE03 Valley Children's Specialty… | Madera, CA |  | J-1 and H1B visa sponsorship | Dec 7 |
 | [Hospitalist Physician](https://quessa.io/jobs/hospitalist-physician-bassett-healthcare-network-b1a28d24?utm_source=github) | Bassett Healthcare Network | Oneonta |  | Visa Sponsorship Available | Dec 4 |
 | [Specialty Physician - Breast Imaging Radiologist](https://quessa.io/jobs/specialty-physician-breast-imaging-radiologist-university-health-93917648?utm_source=github) | University Health | San Antonio |  | We welcome H1B visa candidates. | Dec 1 |
+| [Physician Electrophysiology Cardiologist](https://quessa.io/jobs/physician-electrophysiology-cardiologist-ascension-iologist?utm_source=github) | Ascension | Manhattan, United States; Wichita |  | Visa Eligibility: J1 & H1-B | Dec 1 |
 | [Specialty Physician - Diagnostic Radiologist](https://quessa.io/jobs/specialty-physician-diagnostic-radiologist-university-health-96578352?utm_source=github) | University Health | San Antonio | $550k to $630k | We welcome H1B visa candidates. | Dec 1 |
+| [Teesside - Veterinary Surgeon - Pet A&E / Inpatient Team Leader](https://quessa.io/jobs/teesside-veterinary-surgeon-pet-a-e-inpatient-team-leader-animal-trust-ohr-1237?utm_source=github) | Animal Trust | Teesside, Stockton-on-Tees |  | Visa Sponsorship available | Nov 26 |
+| [Lead Veterinary Surgeon](https://quessa.io/jobs/lead-veterinary-surgeon-animal-trust-ohr-1254?utm_source=github) | Animal Trust | Warrington, Cheshire |  | Visa Sponsorship available | Nov 26 |
+| [Night Veterinary Surgeon](https://quessa.io/jobs/night-veterinary-surgeon-animal-trust-ohr-1255?utm_source=github) | Animal Trust ([2 more](https://quessa.io/companies/animal-trust?utm_source=github)) | Warrington, Cheshire |  | Visa Sponsorship available | Nov 26 |
 | [Family Medicine Physician](https://quessa.io/jobs/family-medicine-physician-mayo-clinic-e-395832?utm_source=github) | Mayo Clinic | Mankato, MN |  | Accepts H1B/J1 visa candidates | Nov 23 |
-| [Cardiology Physician (Non-Invasive) Northern Region](https://quessa.io/jobs/cardiology-physician-non-invasive-northern-region-bassett-healthcare-network-b918cc97?utm_source=github) | Bassett Healthcare Network | Little Falls | $634k to $758k | Visa Sponsorship Available - J-1 and H-1B candidates welcome to apply | Nov 18 |
 
 ## Finance
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Quantitative Researcher (Math PhD)](https://quessa.io/jobs/quantitative-researcher-math-phd-headlands-technologies-llc-73515009?utm_source=github) | Headlands Technologies LLC | Amsterdam; Chicago; London; New York… |  | Relocation and visa support. | Dec 31 |
 | [Cost Analyst](https://quessa.io/jobs/cost-analyst-fii-analyst?utm_source=github) | FII | Houston, TX |  | Open to candidates requiring work sponsorship (OPT/CPT/H-1B). | Dec 31 |
 | [Senior Accountant](https://quessa.io/jobs/senior-accountant-openart-ai-8b990410?utm_source=github) | OpenArt AI | San Carlos, California | $100k to $125k | Visa sponsorship available | Dec 15 |
 | [Billing Operations Specialist](https://quessa.io/jobs/billing-operations-specialist-fal-a134d57f?utm_source=github) | fal | San Francisco | $100k to $140k | We offer visa sponsorship and will help you relocate to San Francisco. | Dec 4 |
@@ -157,6 +180,7 @@ _Updated January 1, 2027._
 | [Head of Growth](https://quessa.io/jobs/head-of-growth-dualentry-f8e5fbd0?utm_source=github) | DualEntry | New York City | $220k to $280k | Visa & permanent residence sponsorship | Dec 4 |
 | [Senior Manager, Influencer Marketing](https://quessa.io/jobs/senior-manager-influencer-marketing-openart-ai-f941a954?utm_source=github) | OpenArt AI | San Carlos, California, USA; United States | $180k to $230k | Visa sponsorship available. | Dec 3 |
 | [Employer Brand Lead](https://quessa.io/jobs/employer-brand-lead-conduct-df3caa10?utm_source=github) | Conduct | NYC, US or London, UK | $150k to $200k | We sponsor visas from everywhere. | Dec 2 |
+| [Digital Media Buyer - HYBRID](https://quessa.io/jobs/digital-media-buyer-hybrid-reachmobi-oohr-289?utm_source=github) | ReachMobi | Philadelphia, Pennsylvania |  | Sponsorship available | Dec 2 |
 | [Senior Manager, Social Media](https://quessa.io/jobs/senior-manager-social-media-openart-ai-8509dac6?utm_source=github) | OpenArt AI | San Carlos, California |  | Visa sponsorship available | Dec 1 |
 
 ## Sales
@@ -175,8 +199,6 @@ _Updated January 1, 2027._
 | [GTM, AI-Native](https://quessa.io/jobs/gtm-ai-native-parallel-web-systems-277f354d?utm_source=github) | Parallel Web Systems | San Francisco or Palo Alto; New York, New… | $100k to $150k | Visa sponsorships | Nov 24 |
 | [Sales Development Representative (Outbound)](https://quessa.io/jobs/sales-development-representative-outbound-retell-ai-d742f755?utm_source=github) | Retell AI | San Francisco Bay Area | $130k to $150k | US Visas: Retell AI is open to sponsoring work authorization for qualified candidates. | Nov 24 |
 | [Compute Sourcing](https://quessa.io/jobs/compute-sourcing-fal-d9a3b06e?utm_source=github) | fal | San Francisco | $120k to $150k | We offer visa sponsorship and will help you relocate to San Francisco. | Nov 19 |
-| [Account Executive](https://quessa.io/jobs/account-executive-lighthouse-51af967a?utm_source=github) | Lighthouse | San Francisco; Remote; New York City | $100k to $125k | We sponsor visas, obviously. | Nov 18 |
-| [Strategic Account Lead](https://quessa.io/jobs/strategic-account-lead-david-ai-3426a216?utm_source=github) | David AI | San Francisco; New York City | $180k to $280k | We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. | Nov 18 |
 
 ## Operations
 
@@ -186,6 +208,8 @@ _Updated January 1, 2027._
 | [Workplace Coordinator](https://quessa.io/jobs/workplace-coordinator-parallel-web-systems-386ebd1c?utm_source=github) | Parallel Web Systems | New York, New York | $100k to $135k | Visa sponsorships | Dec 30 |
 | [Assistant Project Manager](https://quessa.io/jobs/assistant-project-manager-aecom-69235271?utm_source=github) | AECOM | Winter Park |  | Sponsorship is available for this position. | Dec 29 |
 | [Construction Assistant Project Manager](https://quessa.io/jobs/construction-assistant-project-manager-aecom-69232929?utm_source=github) | AECOM | Albany |  | Sponsorship is available for this position. | Dec 29 |
+| [Associate Director, Operations - Spray Drying](https://quessa.io/jobs/associate-director-operations-spray-drying-merck-sharp-dohme-y-drying?utm_source=github) | Merck | Elkton | $129k to $203k | VISA Sponsorship: Yes | Dec 28 |
+| [Director, Technical Operations (Small Molecule Drug Substance)](https://quessa.io/jobs/director-technical-operations-small-molecule-drug-substance-merck-sharp-dohme-ubstance?utm_source=github) | Merck | Elkton | $173k to $273k | VISA Sponsorship: Yes | Dec 19 |
 | [Operations Lead](https://quessa.io/jobs/operations-lead-voltai-53884333?utm_source=github) | Voltai | Palo Alto Office |  | Visa sponsorship available. | Dec 16 |
 | [Manager, Pricing & Commercial Operations](https://quessa.io/jobs/manager-pricing-commercial-operations-verkada-26397007?utm_source=github) | Verkada | New York City, NY United States | $165k to $200k | We do sponsor and take over sponsorship of employment visas for this role. | Dec 14 |
 | [Launcher](https://quessa.io/jobs/launcher-dualentry-05b66c31?utm_source=github) | DualEntry | New York City |  | Visa & permanent residence sponsorship | Dec 10 |
@@ -197,7 +221,6 @@ _Updated January 1, 2027._
 | [Staff Business Architect](https://quessa.io/jobs/staff-business-architect-ford-le-74548?utm_source=github) | Ford | Long Beach, CA |  | Visa sponsorship is available for this position. | Nov 23 |
 | [Senior Business Architect](https://quessa.io/jobs/senior-business-architect-ford-le-74550?utm_source=github) | Ford | Long Beach, CA, United States; Palo Alto, CA |  | Visa sponsorship is available for this position. | Nov 23 |
 | [Member of Business Staff](https://quessa.io/jobs/member-of-business-staff-tavi-032253fa?utm_source=github) | Tavi | New York City | $150k to $250k | Visa: We sponsor visas and support you through the immigration process. | Nov 21 |
-| [Legal Operations](https://quessa.io/jobs/legal-operations-fal-92a7a505?utm_source=github) | fal | San Francisco | $130k to $180k | We offer visa sponsorship and will help you relocate to San Francisco. | Nov 18 |
 
 ## People and recruiting
 
@@ -212,7 +235,6 @@ _Updated January 1, 2027._
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
 | [Enterprise Program Manager](https://quessa.io/jobs/enterprise-program-manager-voltai-48912201?utm_source=github) | Voltai | Palo Alto Office |  | Visa sponsorship available. | Dec 16 |
-| [Head of Deployments](https://quessa.io/jobs/head-of-deployments-david-ai-ea034147?utm_source=github) | David AI | San Francisco | $260k to $320k | We sponsor international candidates across several visa types, including H-1B transfers, H-1B1, O-1, E-3, and TN. | Nov 18 |
 
 ## Legal
 
@@ -226,8 +248,12 @@ _Updated January 1, 2027._
 
 | Job | Employer | Where | Pay | In their words | Posted |
 | --- | --- | --- | --- | --- | --- |
+| [Principal Scientist, Mass Spec & Quantitative Pharmacology](https://quessa.io/jobs/principal-scientist-mass-spec-quantitative-pharmacology-merck-sharp-dohme-macology?utm_source=github) | Merck | Boston | $176k to $277k | VISA Sponsorship: Yes | Dec 30 |
 | [Staff HV Electrical System Validation Engineer](https://quessa.io/jobs/staff-hv-electrical-system-validation-engineer-ford-le-74455?utm_source=github) | Ford | Allen Park, MI, United States; Long Beach, CA | $133k to $251k | Visa sponsorship is available for this position. | Dec 28 |
+| [Principal Scientist, Radiolabeled Chemistry](https://quessa.io/jobs/principal-scientist-radiolabeled-chemistry-merck-sharp-dohme-hemistry?utm_source=github) | Merck | Rahway | $173k to $273k | VISA Sponsorship: Yes | Dec 27 |
 | [Director of Electrical Hardware](https://quessa.io/jobs/director-of-electrical-hardware-ford-le-75957?utm_source=github) | Ford | Long Beach, CA |  | Visa sponsorship is available for this position. | Dec 27 |
+| [Lab Technician & Specialist](https://quessa.io/jobs/lab-technician-specialist-the-university-of-virginia-ecialist?utm_source=github) | The University of Virginia | Charlottesville |  | This position will sponsor applicants already in the US for work visas. | Dec 27 |
+| [Associate Principal Scientist, Cellular Pharmacology and Lead Discovery](https://quessa.io/jobs/associate-principal-scientist-cellular-pharmacology-and-lead-discovery-merck-shar-iscovery?utm_source=github) | Merck ([11 more](https://quessa.io/companies/merck-sharp-dohme?utm_source=github)) | San Diego | $142k to $224k | VISA Sponsorship: Yes | Dec 26 |
 | [Team Manager-Innovation](https://quessa.io/jobs/team-manager-innovation-ford-le-74594?utm_source=github) | Ford ([22 more](https://quessa.io/companies/ford?utm_source=github)) | Avon Lake, OH | $116k to $218k | Visa sponsorship is available for this position. | Dec 24 |
 | [Hardware Engineer (Summer Co-Op 2027)](https://quessa.io/jobs/hardware-engineer-summer-co-op-2027-verkada-31186007?utm_source=github) | Verkada | San Mateo, CA United States |  | We do sponsor and take over sponsorship of employment visas for this role. | Dec 21 |
 | [Product Design Mechanical Engineer (Summer Co-op)](https://quessa.io/jobs/product-design-mechanical-engineer-summer-co-op-verkada-26620007?utm_source=github) | Verkada | San Mateo, CA United States |  | We do sponsor and take over sponsorship of employment visas for this role. | Dec 18 |
